@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nebula Journal</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo">N</div>
+      <div>
+        <div style="font-weight:800">Nebula Journal</div>
+        <div style="font-size:12px;color:var(--muted)">Ton journal web</div>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="publisher.html">Publier</a>
+      <a href="README.md">Aide</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="left">
+        <h1>Bienvenue sur Nebula Journal</h1>
+        <p class="small">Un journal web simple. Écris, ajoute une image, publie. Hébergeable sur GitHub Pages.</p>
+      </div>
+      <div>
+        <a class="btn" href="publisher.html">Publier un article</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Articles récents</h2>
+      <div id="posts" class="post-list" aria-live="polite">
+        <!-- Les articles seront rendus ici -->
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Publier - Nebula Journal</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo">N</div>
+      <div>
+        <div style="font-weight:800">Nebula Journal</div>
+        <div style="font-size:12px;color:var(--muted)">Interface du publicateur</div>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="publisher.html">Publier</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Créer / Éditer un article</h2>
+
+    <div id="auth" class="card" style="margin-bottom:14px">
+      <p class="small">Protection simple : entre le mot de passe pour accéder à l'éditeur.</p>
+      <div class="form-row">
+        <input id="pwd" class="input" placeholder="Mot de passe (par défaut: 1234)">
+        <button id="loginBtn" class="btn">Se connecter</button>
+      </div>
+    </div>
+
+    <div id="editor" class="card" style="display:none">
+      <div class="form-row">
+        <input id="title" class="input" placeholder="Titre de l'article">
+      </div>
+      <div class="form-row">
+        <input id="cover" type="file" accept="image/*">
+        <small class="small">Image de couverture (optionnel)</small>
+      </div>
+      <div class="form-row">
+        <textarea id="content" placeholder="Ton texte... (support basique, pas de markdown obligatoire)"></textarea>
+      </div>
+      <div class="post-meta">
+        <button id="publish" class="btn">Publier</button>
+        <button id="saveDraft" class="btn ghost">Sauvegarder brouillon</button>
+        <button id="clearAll" class="btn ghost">Supprimer tout (danger)</button>
+      </div>
+
+      <h3 style="margin-top:20px">Brouillons & articles</h3>
+      <div id="manageList"></div>
+    </div>
+
+  </main>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/publisher.js"></script>
+</body>
+</html>
